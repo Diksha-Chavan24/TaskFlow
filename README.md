@@ -38,16 +38,16 @@ The application includes user registration and login, a protected workspace, tas
 ## Screenshots
 
 ### Dashboard
-![TaskFlow dashboard](screenshots/dashboard.png)
+![TaskFlow Dashboard](screenshots/dashboard.png)
 
 ### My Tasks
-![TaskFlow My Tasks view](screenshots/my-tasks.png)
+![TaskFlow My Tasks](screenshots/my-tasks.png)
 
 ### Upcoming Tasks
-![TaskFlow upcoming tasks view](screenshots/upcoming-tasks.png)
+![TaskFlow Upcoming Tasks](screenshots/upcoming-tasks.png)
 
 ### Completed Tasks
-![TaskFlow completed tasks view](screenshots/completed-tasks.png)
+![TaskFlow Completed Tasks](screenshots/completed-tasks.png)
 
 ## Technology Stack
 
@@ -329,6 +329,46 @@ Valid status values are `Pending`, `In Progress`, and `Completed`. Valid priorit
 - Request validation checks task titles, descriptions, status, priority, due dates, and task IDs.
 - Centralized error middleware returns consistent JSON error responses.
 - Environment files containing secrets are excluded from version control through `.gitignore`.
+
+## AI Development Experience – Code0
+
+Code0 VS Code Extension was used as an AI development assistant during the development of TaskFlow. Its suggestions were reviewed, tested, and independently verified.
+
+### Development Activities
+
+**1. Backend Validation and Centralized Error Handling**
+- Used Code0 to plan improvements to task input validation and centralized error handling.
+- Independently reviewed the controller and middleware changes.
+- Ran `node --check` on the relevant backend files and manually tested API workflows.
+- **Outcome:** Improved input validation and consistent API error handling.
+
+**2. Authentication and Protected Routes**
+- Used Code0 to assist with authentication implementation and application-flow improvements.
+- Independently tested registration, login, logout, and protected workspace access.
+- **Outcome:** Authenticated users can access and manage their own tasks.
+
+**3. Frontend UI Improvements**
+- Used Code0 to assist with refining the TaskFlow interface and task-management experience.
+- Independently checked the frontend using ESLint and a production build, and tested the screens in the browser.
+- **Outcome:** Improved dashboard and task-management usability.
+
+**4. Debugging and Code Verification**
+- Used Code0 to assist with reviewing implementation changes and investigating development issues.
+- Independently performed JavaScript syntax checks and tested the application locally.
+- **Outcome:** Verified the main application workflows and resolved development issues.
+
+### Independent Verification
+
+The following were manually checked:
+- User registration, login, and logout.
+- Task creation, editing, and deletion.
+- Task status and priority updates.
+- MongoDB data persistence.
+- Protected routes and authenticated API requests.
+- Backend JavaScript syntax.
+- Frontend linting and production build.
+
+**Note:** A dedicated automated backend test suite is not currently configured.
 
 ## Available Scripts
 
